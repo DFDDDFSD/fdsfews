@@ -1,0 +1,20 @@
+name: VanilikaLock
+version: '${project.version}'
+main: ru.vanilika.lock.VanilikaLock
+api-version: '1.21'
+softdepend: [SettlementPlugin, VanilikaSpawn]
+commands:
+  lock:
+    description: Vanilika Lock — приват сундуков и хранилищ
+    usage: /lock <trust|untrust|list|info|mode|remove|claim|help>
+    aliases: [vlock, chestlock]
+permissions:
+  vanilikalock.use:
+    description: Защита своих хранилищ
+    default: true
+  vanilikalock.bypass:
+    description: Открывать и ломать чужие защищённые хранилища
+    default: op
+  vanilikalock.admin:
+    description: Команды claim и remove для чужих хранилищ
+    default: op
